@@ -28,6 +28,9 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "
 import { useContactForm } from "@/hooks/use-contact";
 
 import profileImg from "@assets/ChatGPT_Image_Jan_21,_2026,_07_35_23_PM_1769042156436.png";
+import gestureImg from "@assets/stock_images/hand_gesture_recogni_92e08757.jpg";
+import webglImg from "@assets/stock_images/3d_architectural_ren_75ff586a.jpg";
+import martialArtsImg from "@assets/stock_images/martial_arts_trainin_0df68e59.jpg";
 
 export default function Home() {
   const contactMutation = useContactForm();
@@ -294,32 +297,26 @@ export default function Home() {
           <SectionHeading title="Featured Projects" subtitle />
           
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            {/* Placeholder projects based on requirements */}
             <ProjectCard 
-              title="Portfolio Website"
-              description="A responsive personal portfolio website built with React, TypeScript, and Tailwind CSS to showcase my skills and experience."
-              tags={["React", "TypeScript", "Tailwind", "Framer Motion"]}
-              repoUrl="https://github.com"
-              // Placeholder abstract image
-              imageUrl="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80" 
+              title="Gesture Controller"
+              description="A computer vision application that allows users to control system functions using hand gestures captured via webcam."
+              tags={["Python", "OpenCV", "MediaPipe", "Computer Vision"]}
+              repoUrl="https://github.com/EnochSam"
+              imageUrl={gestureImg} 
             />
-             {/* Tech workspace placeholder */}
             <ProjectCard 
-              title="E-Commerce Automation Suite"
-              description="Automated testing suite for e-commerce platforms using Selenium and Python, reducing regression testing time by 40%."
-              tags={["Python", "Selenium", "PyTest", "CI/CD"]}
-              repoUrl="https://github.com"
-               // Code screen placeholder
-              imageUrl="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80"
+              title="WebGL House"
+              description="An interactive 3D architectural visualization of a house, featuring dynamic lighting, textures, and camera controls."
+              tags={["WebGL", "JavaScript", "3D Graphics", "GLSL"]}
+              repoUrl="https://github.com/EnochSam"
+              imageUrl={webglImg}
             />
-             {/* Network placeholder */}
             <ProjectCard 
-              title="Network Monitor Tool"
-              description="A dashboard for monitoring network traffic and server health in real-time, built with Python and simple web technologies."
-              tags={["Python", "Networking", "Dashboard"]}
-              repoUrl="https://github.com"
-               // Server room placeholder
-              imageUrl="https://images.unsplash.com/photo-1558494949-ef526b0042a0?w=800&q=80"
+              title="Martial Arts Trainer"
+              description="A digital training assistant designed to help martial artists track progress, refine techniques, and manage training schedules."
+              tags={["Java", "Android", "SQLite", "UI/UX"]}
+              repoUrl="https://github.com/EnochSam"
+              imageUrl={martialArtsImg}
             />
           </div>
           
