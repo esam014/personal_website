@@ -310,15 +310,17 @@ export default function Home() {
             />
 
             <ExperienceCard 
-              role="Taekwondo Brown Belt"
+              role="Black Belt Instructor"
               company="Soaring Eagle Taekwondo"
               location="Manchester, PA"
               period="April 2018 – Present"
               description={[
-                "Maintaining consistent training and discipline in martial arts.",
-                "Developing focus, perseverance, and physical fitness."
+                "Lead classes of up to 30 people of varying ages and backgrounds.",
+                "Help organize public events such as belt tests, demonstrations, and seminars.",
+                "Communicate with prospective students to provide information about the school and connect them with appropriate staff.",
+                "Maintaining consistent training and discipline in martial arts while developing focus and perseverance."
               ]}
-              badges={["Discipline", "Martial Arts", "Persistence"]}
+              badges={["Leadership", "Instruction", "Event Planning", "Communication"]}
             />
 
             <ExperienceCard 
