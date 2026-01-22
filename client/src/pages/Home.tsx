@@ -320,6 +320,17 @@ export default function Home() {
               ]}
               badges={["Discipline", "Martial Arts", "Persistence"]}
             />
+
+            <ExperienceCard 
+              role="Junior Counselor in Training"
+              company="Greenwood Hills Bible Camp"
+              location="Fayetteville, PA"
+              period="August 2021, August 2022"
+              description={[
+                "Led campers in PT, verse memorization, and games to provide a quality experience."
+              ]}
+              badges={["Mentorship", "Leadership", "Organization"]}
+            />
           </div>
         </div>
       </section>
