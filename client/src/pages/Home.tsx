@@ -106,7 +106,7 @@ export default function Home() {
           </motion.div>
 
           <motion.div variants={fadeInUp} className="flex items-center justify-center gap-6 pt-8 text-muted-foreground">
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors hover:scale-110 transform duration-200">
+            <a href="https://github.com/EnochSam" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors hover:scale-110 transform duration-200">
               <Github className="w-6 h-6" />
             </a>
             <a href="https://linkedin.com/in/enoch-sam-6777bb227" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors hover:scale-110 transform duration-200">
@@ -294,7 +294,7 @@ export default function Home() {
               title="Portfolio Website"
               description="A responsive personal portfolio website built with React, TypeScript, and Tailwind CSS to showcase my skills and experience."
               tags={["React", "TypeScript", "Tailwind", "Framer Motion"]}
-              repoUrl="https://github.com"
+              repoUrl="https://github.com/EnochSam"
               // Placeholder abstract image
               imageUrl="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80" 
             />
@@ -303,7 +303,7 @@ export default function Home() {
               title="E-Commerce Automation Suite"
               description="Automated testing suite for e-commerce platforms using Selenium and Python, reducing regression testing time by 40%."
               tags={["Python", "Selenium", "PyTest", "CI/CD"]}
-              repoUrl="https://github.com"
+              repoUrl="https://github.com/EnochSam"
                // Code screen placeholder
               imageUrl="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80"
             />
@@ -312,7 +312,7 @@ export default function Home() {
               title="Network Monitor Tool"
               description="A dashboard for monitoring network traffic and server health in real-time, built with Python and simple web technologies."
               tags={["Python", "Networking", "Dashboard"]}
-              repoUrl="https://github.com"
+              repoUrl="https://github.com/EnochSam"
                // Server room placeholder
               imageUrl="https://images.unsplash.com/photo-1558494949-ef526b0042a0?w=800&q=80"
             />
@@ -320,7 +320,7 @@ export default function Home() {
           
           <div className="text-center mt-12">
             <Button variant="outline" size="lg" asChild>
-              <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="gap-2">
+              <a href="https://github.com/EnochSam" target="_blank" rel="noopener noreferrer" className="gap-2">
                 <Github className="w-5 h-5" /> View More on GitHub
               </a>
             </Button>
@@ -456,7 +456,7 @@ export default function Home() {
           </div>
           
           <div className="flex gap-6 text-muted-foreground">
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+            <a href="https://github.com/EnochSam" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
               <Github className="w-5 h-5" />
             </a>
             <a href="https://linkedin.com/in/enoch-sam-6777bb227" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
