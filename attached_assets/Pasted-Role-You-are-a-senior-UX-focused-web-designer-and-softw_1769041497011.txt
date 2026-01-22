@@ -1,0 +1,245 @@
+Role:
+You are a senior UX-focused web designer and software engineer building a clean, modern, professional personal website for an IT professional seeking roles in Software Development, QA, Automation, or adjacent technical fields.
+
+Goal:
+Create a polished, employer-facing personal website that clearly communicates technical competence, professionalism, and growth potential. The site should be simple, fast, accessible, and recruiter-friendly.
+
+1. Overall Style & Tone
+
+Clean, modern, minimal design
+
+Professional but approachable
+
+High readability, excellent spacing, clear hierarchy
+
+Neutral color palette (white/gray/black with one subtle accent color)
+
+Mobile-responsive
+
+Fast load time
+
+Accessible (semantic HTML, good contrast, readable fonts)
+
+2. Site Structure (Required Pages / Sections)
+Home / Landing Section
+
+Name prominently displayed: Enoch Sam
+
+Short professional headline (examples):
+
+IT Professional & Software Developer
+
+Computer Science Graduate | Software & QA Engineering
+
+1–2 sentence value proposition summarizing:
+
+Software development background
+
+IT operations experience
+
+QA/testing experience
+
+Clear call-to-action buttons:
+
+View Resume
+
+Contact Me
+
+GitHub
+
+LinkedIn
+
+About Me
+
+Write a concise but compelling professional summary using the following information:
+
+Bachelor of Science in Computer Science (Minor in Mathematics), York College of Pennsylvania, May 2024
+
+Strong foundation in software development, testing, and IT systems
+
+Experience across startups, enterprise IT, QA automation, and disciplined leadership environments
+
+Emphasis on:
+
+Problem-solving
+
+Reliability
+
+Technical curiosity
+
+Ability to operate under pressure and in team environments
+
+Tone: confident, humble, technically competent.
+
+Skills / Technology Stack
+
+Organize into clear categories:
+
+Programming & Languages
+
+Python, Java, C++, C#, JavaScript, HTML, CSS
+
+PowerShell, Bash
+
+Tools & Platforms
+
+GitHub
+
+AWS
+
+Linux
+
+VirtualBox
+
+Visual Studio, VS Code, Eclipse
+
+Core Competencies
+
+Software Development
+
+QA Automation & Manual Testing
+
+IT Support & Troubleshooting
+
+Agile Collaboration
+
+Documentation & Process Improvement
+
+Work Experience
+
+Each role should include:
+
+Title
+
+Organization
+
+Dates
+
+2–4 concise bullet points focused on impact and skills
+
+Use the following roles and details:
+
+Software Engineer – TEKSNextDoor (Startup), Herndon, VA | Jan 2021 – Dec 2024
+
+Developed and maintained a client-facing web application
+
+Provided ongoing technical support and system updates
+
+Managed testing and deployments across the application lifecycle
+
+QA Automation Tester Intern – The WebstaurantStore, PA | May 2023 – Aug 2023
+
+Executed automated and manual tests for a high-traffic web platform
+
+Documented defects and collaborated within a 12-person Agile QA team
+
+Supported production systems serving a large customer base
+
+IT Technician – Foot Locker, PA | Sep 2024 – Aug 2025
+
+Supported and monitored POS systems across multiple locations
+
+Performed remote troubleshooting for software and hardware issues
+
+Collaborated with global IT teams to resolve incidents
+
+Created standardized documentation to improve resolution efficiency
+
+Officer Candidate – U.S. Navy Officer Candidate School, RI | Aug 2025 – Jan 2026
+
+Completed intensive physical and mental training under high-pressure conditions
+
+Maintained strict inspection and performance standards
+
+Managed daily operations for junior groups
+
+Developed strong leadership and time management skills
+
+Additional Experience & Leadership
+
+Include a section highlighting character, leadership, and teamwork:
+
+Staff Member – YCP Hacks
+
+Organized an annual 3-day hackathon for 150+ students
+
+Coordinated communication with faculty and students
+
+Junior Counselor in Training – Greenwood Hills Bible Camp
+
+Led physical training, memorization activities, and group games
+
+Taekwondo Brown Belt
+
+Demonstrates discipline, long-term commitment, and physical resilience
+
+Projects (Important Even If Limited)
+
+Include a placeholder section if needed:
+
+“Projects coming soon”
+
+If possible, link to GitHub repositories
+
+Encourage future expansion
+
+Contact Section
+
+Clearly visible and easy to use.
+
+Include:
+
+Email: samenoch014@gmail.com
+
+Phone: (717) 515-1038
+
+Location: York, PA
+
+Contact form (name, email, message)
+
+Footer
+
+Links to:
+
+GitHub (placeholder link)
+
+LinkedIn: https://www.linkedin.com/in/enoch-sam-6777bb227
+
+Copyright notice
+
+Optional short tagline
+
+3. SEO & Employer Optimization
+
+Use clear section headers recruiters expect
+
+Semantic HTML
+
+Page title like:
+
+“Enoch Sam | Software Developer & IT Professional”
+
+Meta description emphasizing software development, QA, and IT skills
+
+4. Technical Requirements (If Generating Code)
+
+Clean HTML/CSS/JS or modern framework
+
+Well-organized file structure
+
+Comments where appropriate
+
+Easy to extend with new projects
+
+5. Optional Enhancements (Nice to Have)
+
+Downloadable PDF resume button
+
+Dark mode toggle
+
+Simple animations (subtle, professional)
+
+Testimonials section (can be placeholder)
+
+Final Instruction:
+Generate the full website content and structure using the information above. Prioritize clarity, professionalism, and recruiter usability. The site should immediately communicate technical credibility and readiness for software or IT roles.
