@@ -1,8 +1,5 @@
 import { motion } from "framer-motion";
 import { Link as ScrollLink } from "react-scroll";
-import { useForm } from "react-hook-form";
-import { zodResolver } from "@hookform/resolvers/zod";
-import { insertMessageSchema } from "@shared/schema";
 import {
   Github,
   Linkedin,
@@ -22,10 +19,6 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { ExperienceCard } from "@/components/ExperienceCard";
 import { ProjectCard } from "@/components/ProjectCard";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
-import { useContactForm } from "@/hooks/use-contact";
 
 import profileImg from "@assets/ChatGPT_Image_Jan_21,_2026,_07_35_23_PM_1769042156436.png";
 import gestureImg from "@assets/stock_images/hand_gesture_recogni_92e08757.jpg";
@@ -33,23 +26,6 @@ import webglImg from "@assets/stock_images/3d_architectural_ren_75ff586a.jpg";
 import martialArtsImg from "@assets/stock_images/martial_arts_trainin_0df68e59.jpg";
 
 export default function Home() {
-  const contactMutation = useContactForm();
-  
-  const form = useForm({
-    resolver: zodResolver(insertMessageSchema),
-    defaultValues: {
-      name: "",
-      email: "",
-      message: "",
-    },
-  });
-
-  const onSubmit = (data: any) => {
-    contactMutation.mutate(data, {
-      onSuccess: () => form.reset(),
-    });
-  };
-
   const fadeInUp = {
     hidden: { opacity: 0, y: 60 },
     visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } }
@@ -97,8 +73,8 @@ export default function Home() {
           
           <motion.div variants={fadeInUp} className="flex flex-wrap items-center justify-center gap-4 pt-4">
             <Button size="lg" className="rounded-full px-8 text-base h-12 shadow-lg shadow-primary/20 hover:shadow-primary/30 transition-all" asChild>
-              <ScrollLink to="contact" smooth={true} duration={500} offset={-100} className="cursor-pointer">
-                Contact Me
+              <ScrollLink to="about" smooth={true} duration={500} offset={-100} className="cursor-pointer">
+                About Me
               </ScrollLink>
             </Button>
             <Button variant="outline" size="lg" className="rounded-full px-8 text-base h-12" asChild>
@@ -380,125 +356,6 @@ export default function Home() {
                 <CheckCircle2 className="w-5 h-5 text-primary" /> College Projects GitHub
               </a>
             </Button>
-          </div>
-        </div>
-      </section>
-
-      {/* Contact Section */}
-      <section id="contact" className="py-20 bg-secondary/30">
-        <div className="container mx-auto px-4">
-          <SectionHeading title="Get In Touch" subtitle="Contact" />
-          
-          <div className="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
-            <div className="space-y-8">
-              <h3 className="text-2xl font-bold font-heading">Let's Connect</h3>
-              <p className="text-muted-foreground text-lg">
-                I'm currently looking for new opportunities in Software Engineering, QA Automation, or IT Operations. 
-                Whether you have a question or just want to say hi, I'll try my best to get back to you!
-              </p>
-              
-              <div className="space-y-6">
-                <div className="flex items-center gap-4">
-                  <div className="p-3 bg-background rounded-full shadow-sm">
-                    <Mail className="w-6 h-6 text-primary" />
-                  </div>
-                  <div>
-                    <p className="text-sm text-muted-foreground">Email</p>
-                    <a href="mailto:samenoch014@gmail.com" className="font-medium hover:text-primary transition-colors">
-                      samenoch014@gmail.com
-                    </a>
-                  </div>
-                </div>
-                
-                <div className="flex items-center gap-4">
-                  <div className="p-3 bg-background rounded-full shadow-sm">
-                    <Globe className="w-6 h-6 text-primary" />
-                  </div>
-                  <div>
-                    <p className="text-sm text-muted-foreground">Location</p>
-                    <p className="font-medium">York, PA</p>
-                  </div>
-                </div>
-
-                <div className="flex items-center gap-4">
-                  <div className="p-3 bg-background rounded-full shadow-sm">
-                    <Linkedin className="w-6 h-6 text-primary" />
-                  </div>
-                  <div>
-                    <p className="text-sm text-muted-foreground">LinkedIn</p>
-                    <a 
-                      href="https://linkedin.com/in/enoch-sam-6777bb227" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="font-medium hover:text-primary transition-colors"
-                    >
-                      enoch-sam-6777bb227
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-background rounded-2xl p-8 shadow-lg border border-border/50">
-              <Form {...form}>
-                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-                  <FormField
-                    control={form.control}
-                    name="name"
-                    render={({ field }) => (
-                      <FormItem>
-                        <FormLabel>Name</FormLabel>
-                        <FormControl>
-                          <Input placeholder="Your name" className="bg-secondary/20" {...field} />
-                        </FormControl>
-                        <FormMessage />
-                      </FormItem>
-                    )}
-                  />
-                  
-                  <FormField
-                    control={form.control}
-                    name="email"
-                    render={({ field }) => (
-                      <FormItem>
-                        <FormLabel>Email</FormLabel>
-                        <FormControl>
-                          <Input placeholder="your.email@example.com" type="email" className="bg-secondary/20" {...field} />
-                        </FormControl>
-                        <FormMessage />
-                      </FormItem>
-                    )}
-                  />
-                  
-                  <FormField
-                    control={form.control}
-                    name="message"
-                    render={({ field }) => (
-                      <FormItem>
-                        <FormLabel>Message</FormLabel>
-                        <FormControl>
-                          <Textarea 
-                            placeholder="How can I help you?" 
-                            className="min-h-[150px] bg-secondary/20 resize-none" 
-                            {...field} 
-                          />
-                        </FormControl>
-                        <FormMessage />
-                      </FormItem>
-                    )}
-                  />
-                  
-                  <Button 
-                    type="submit" 
-                    className="w-full" 
-                    size="lg"
-                    disabled={contactMutation.isPending}
-                  >
-                    {contactMutation.isPending ? "Sending..." : "Send Message"}
-                  </Button>
-                </form>
-              </Form>
-            </div>
           </div>
         </div>
       </section>
