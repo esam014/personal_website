@@ -27,6 +27,8 @@ import { Textarea } from "@/components/ui/textarea";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { useContactForm } from "@/hooks/use-contact";
 
+import profileImg from "@assets/ChatGPT_Image_Jan_21,_2026,_07_35_23_PM_1769042156436.png";
+
 export default function Home() {
   const contactMutation = useContactForm();
   
@@ -131,11 +133,12 @@ export default function Home() {
               className="relative"
             >
               <div className="aspect-square rounded-2xl overflow-hidden bg-white shadow-xl border border-border/50 max-w-md mx-auto relative group">
-                {/* Abstract placeholder for profile image */}
-                <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent z-10" />
-                <div className="w-full h-full bg-muted flex items-center justify-center">
-                  <Terminal className="w-32 h-32 text-muted-foreground/20" />
-                </div>
+                <img 
+                  src={profileImg} 
+                  alt="Enoch Sam" 
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
               </div>
               <div className="absolute -bottom-6 -right-6 w-48 h-48 bg-primary/10 rounded-full blur-3xl -z-10" />
             </motion.div>
