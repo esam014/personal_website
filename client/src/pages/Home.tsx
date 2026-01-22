@@ -159,10 +159,13 @@ export default function Home() {
               className="space-y-6 text-lg text-muted-foreground leading-relaxed"
             >
               <p>
-                I am a recent Computer Science graduate from York College of Pennsylvania with a minor in Mathematics. My journey in tech is driven by a strong desire to solve complex problems and build reliable systems.
+                I am a Computer Science graduate from York College of Pennsylvania with a minor in Mathematics, motivated by a deep interest in problem-solving and building dependable, scalable systems. I have experience across software engineering, QA automation, and IT support, allowing me to adapt quickly to new technologies and environments.
               </p>
               <p>
-                With experience ranging from software development at startups to QA automation in enterprise environments, I bring a versatile skillset. I thrive in collaborative settings and have honed my leadership skills through officer training in the U.S. Navy.
+                At 14, I set my sights on becoming a U.S. Navy fighter pilot and structured my life around that goal—graduating high school at 15, college at 18, and completing Navy Officer Candidate School by age 20. Although I was medically disqualified from aviation, the process instilled an exceptional level of discipline, perseverance, and comfort with steep learning curves.
+              </p>
+              <p>
+                I now channel that same dedication and intensity into software development. I enjoy mastering new tools, collaborating with teams, and tackling complex problems with focus and accountability.
               </p>
               <div className="grid grid-cols-2 gap-4 pt-4">
                 {[
