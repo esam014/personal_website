@@ -22,6 +22,7 @@ export function Navigation() {
     { name: "Experience", to: "experience" },
     { name: "Leadership", to: "leadership" },
     { name: "Projects", to: "projects" },
+    { name: "Contact", to: "contact" },
   ];
 
   return (
