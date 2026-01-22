@@ -274,7 +274,16 @@ export default function Home() {
               ]}
               badges={["IT Support", "POS Systems", "Troubleshooting"]}
             />
-            
+          </div>
+        </div>
+      </section>
+
+      {/* Additional Experience and Leadership Section */}
+      <section id="leadership" className="py-20">
+        <div className="container mx-auto px-4">
+          <SectionHeading title="Additional Experience & Leadership" subtitle="Involvement" />
+          
+          <div className="max-w-4xl mx-auto space-y-8">
             <ExperienceCard 
               role="Officer Candidate"
               company="U.S. Navy Officer Candidate School"
@@ -286,6 +295,30 @@ export default function Home() {
                 "Developed strong leadership and time management skills managing junior groups."
               ]}
               badges={["Leadership", "Operations", "Resilience"]}
+            />
+
+            <ExperienceCard 
+              role="Staff Member"
+              company="YCP Hacks"
+              location="York, PA"
+              period="Aug 2023 – Present"
+              description={[
+                "Organized an annual, student-led, 3-day hackathon competition for 150+ students.",
+                "Communicated with teachers, students, and other schools to increase awareness of the event."
+              ]}
+              badges={["Event Planning", "Community", "Communication"]}
+            />
+
+            <ExperienceCard 
+              role="Taekwondo Brown Belt"
+              company="Soaring Eagle Taekwondo"
+              location="Manchester, PA"
+              period="April 2018 – Present"
+              description={[
+                "Maintaining consistent training and discipline in martial arts.",
+                "Developing focus, perseverance, and physical fitness."
+              ]}
+              badges={["Discipline", "Martial Arts", "Persistence"]}
             />
           </div>
         </div>

@@ -20,6 +20,7 @@ export function Navigation() {
     { name: "About", to: "about" },
     { name: "Skills", to: "skills" },
     { name: "Experience", to: "experience" },
+    { name: "Leadership", to: "leadership" },
     { name: "Projects", to: "projects" },
     { name: "Contact", to: "contact" },
   ];
