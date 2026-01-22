@@ -315,7 +315,7 @@ export default function Home() {
               title="Martial Arts Trainer"
               description="A digital training assistant designed to help martial artists track progress, refine techniques, and manage training schedules."
               tags={["Java", "Android", "SQLite", "UI/UX"]}
-              repoUrl="https://github.com/EnochSam"
+              repoUrl="https://github.com"
               imageUrl={martialArtsImg}
             />
           </div>
