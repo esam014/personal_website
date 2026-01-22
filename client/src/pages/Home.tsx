@@ -130,7 +130,7 @@ export default function Home() {
       {/* About Section */}
       <section id="about" className="py-20 bg-secondary/30">
         <div className="container mx-auto px-4">
-          <SectionHeading title="About Me" subtitle />
+          <SectionHeading title="About Me" subtitle="York College Graduate" />
           
           <div className="grid md:grid-cols-2 gap-12 items-center max-w-5xl mx-auto">
             <motion.div 
@@ -185,7 +185,7 @@ export default function Home() {
       {/* Skills Section */}
       <section id="skills" className="py-20">
         <div className="container mx-auto px-4">
-          <SectionHeading title="Technical Skills" subtitle />
+          <SectionHeading title="Technical Skills" subtitle="Expertise" />
           
           <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
             {[
@@ -233,7 +233,7 @@ export default function Home() {
       {/* Experience Section */}
       <section id="experience" className="py-20 bg-secondary/30">
         <div className="container mx-auto px-4">
-          <SectionHeading title="Work Experience" subtitle />
+          <SectionHeading title="Work Experience" subtitle="Career" />
           
           <div className="max-w-4xl mx-auto space-y-8">
             <ExperienceCard 
@@ -294,7 +294,7 @@ export default function Home() {
       {/* Projects Section */}
       <section id="projects" className="py-20">
         <div className="container mx-auto px-4">
-          <SectionHeading title="Featured Projects" subtitle />
+          <SectionHeading title="Featured Projects" subtitle="Showcase" />
           
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
             <ProjectCard 
@@ -338,7 +338,7 @@ export default function Home() {
       {/* Contact Section */}
       <section id="contact" className="py-20 bg-secondary/30">
         <div className="container mx-auto px-4">
-          <SectionHeading title="Get In Touch" subtitle />
+          <SectionHeading title="Get In Touch" subtitle="Contact" />
           
           <div className="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
             <div className="space-y-8">
